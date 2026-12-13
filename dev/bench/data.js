@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797129549483,
+  "lastUpdate": 1797129695442,
   "repoUrl": "https://github.com/zerodeltatrade/crosscheck",
   "entries": {
     "Dilithium2": [
@@ -232140,6 +232140,46 @@ window.BENCHMARK_DATA = {
           {
             "name": "cross-rsdpg-256-fast verify",
             "value": 1583522,
+            "unit": "cycles",
+            "extra": "Target platform: x86_64-Linux-7.0.0-1020-azure | Compiler: gcc (15.2.0) | Compile options: [-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast] | OQS version: 0.18.0-dev (major: 0, minor: 18, patch: 0, pre-release: -dev) | Git commit: c6afe364978323eedd045038c94035ecb00cec38 | OpenSSL enabled: Yes (OpenSSL 3.5.5 27 Jan 2026) | AES: NI | SHA-2: OpenSSL | SHA-3: AVX2 | OQS build flags: OQS_DIST_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release | CPU exts active: ADX AES AVX AVX2 BMI1 BMI2 PCLMULQDQ POPCNT SSE SSE2 SSE3 | "
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Michael Baentsch",
+            "username": "baentsch",
+            "email": "57787676+baentsch@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "c6afe364978323eedd045038c94035ecb00cec38",
+          "message": "add CT explanation [skip ci] (#2756)\n\nSigned-off-by: baentsch <57787676+baentsch@users.noreply.github.com>",
+          "timestamp": "2026-12-04T19:02:46Z",
+          "url": "https://github.com/zerodeltatrade/crosscheck/commit/c6afe364978323eedd045038c94035ecb00cec38"
+        },
+        "date": 1797129694126,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "cross-rsdpg-256-fast keypair",
+            "value": 70916,
+            "unit": "cycles",
+            "extra": "Target platform: x86_64-Linux-7.0.0-1020-azure | Compiler: gcc (15.2.0) | Compile options: [-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast] | OQS version: 0.18.0-dev (major: 0, minor: 18, patch: 0, pre-release: -dev) | Git commit: c6afe364978323eedd045038c94035ecb00cec38 | OpenSSL enabled: Yes (OpenSSL 3.5.5 27 Jan 2026) | AES: NI | SHA-2: OpenSSL | SHA-3: AVX2 | OQS build flags: OQS_DIST_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release | CPU exts active: ADX AES AVX AVX2 BMI1 BMI2 PCLMULQDQ POPCNT SSE SSE2 SSE3 | "
+          },
+          {
+            "name": "cross-rsdpg-256-fast sign",
+            "value": 2387521,
+            "unit": "cycles",
+            "extra": "Target platform: x86_64-Linux-7.0.0-1020-azure | Compiler: gcc (15.2.0) | Compile options: [-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast] | OQS version: 0.18.0-dev (major: 0, minor: 18, patch: 0, pre-release: -dev) | Git commit: c6afe364978323eedd045038c94035ecb00cec38 | OpenSSL enabled: Yes (OpenSSL 3.5.5 27 Jan 2026) | AES: NI | SHA-2: OpenSSL | SHA-3: AVX2 | OQS build flags: OQS_DIST_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release | CPU exts active: ADX AES AVX AVX2 BMI1 BMI2 PCLMULQDQ POPCNT SSE SSE2 SSE3 | "
+          },
+          {
+            "name": "cross-rsdpg-256-fast verify",
+            "value": 1579168,
             "unit": "cycles",
             "extra": "Target platform: x86_64-Linux-7.0.0-1020-azure | Compiler: gcc (15.2.0) | Compile options: [-Wa,--noexecstack;-fomit-frame-pointer;-fdata-sections;-ffunction-sections;-Wl,--gc-sections;-Wbad-function-cast] | OQS version: 0.18.0-dev (major: 0, minor: 18, patch: 0, pre-release: -dev) | Git commit: c6afe364978323eedd045038c94035ecb00cec38 | OpenSSL enabled: Yes (OpenSSL 3.5.5 27 Jan 2026) | AES: NI | SHA-2: OpenSSL | SHA-3: AVX2 | OQS build flags: OQS_DIST_BUILD OQS_OPT_TARGET=generic CMAKE_BUILD_TYPE=Release | CPU exts active: ADX AES AVX AVX2 BMI1 BMI2 PCLMULQDQ POPCNT SSE SSE2 SSE3 | "
           }
